@@ -1,0 +1,50 @@
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment files (NUNCA commitar chaves — .env esta em .gitignore)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Caches
+.cache/
+.parcel-cache/
+.eslintcache
+.npm/
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Test artifacts / coverage
+coverage/
+test-results/
+playwright-report/
+playwright/.cache/
+.playwright/
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Supabase local cache (nao sao secrets, apenas artefactos locais)
+supabase/.branches/
+supabase/.temp/

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>A injeção de metadados Geo-SEO explicada — Centro de Ajuda · Conecta Rank</title>
+<meta name="description" content="O que são EXIF, IPTC e XMP, por que razão são importantes, e como o Conecta Rank os escreve nas tuas imagens." />
+<link rel="canonical" href="/help/injecao-metadados.html" />
+<meta property="og:title" content="A injeção de metadados Geo-SEO explicada" />
+<meta property="og:type" content="article" />
+<link rel="icon" type="image/png" href="/media__1780306494358.png" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="help-header">
+  <div class="container header-inner">
+    <a href="/help/" class="logo">
+      <div class="logo-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+      <span class="logo-text">Conecta<span>Rank</span></span>
+    </a>
+    <a href="/" class="btn-back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7M19 12H5"/></svg> Voltar à App</a>
+  </div>
+</header>
+
+<main>
+  <article>
+    <header class="article-header">
+      <div class="container-narrow">
+        <nav class="breadcrumb"><a href="/help/">Centro de Ajuda</a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg><span>Metadados Geo-SEO</span></nav>
+        <h1>A injeção de metadados Geo-SEO explicada</h1>
+        <p class="lede">Quando carregas uma foto da tua fachada para o Google Business Profile, podes simplesmente arrastar o ficheiro. Mas se quiseres maximizar o sinal de SEO local, escreves <strong>metadados estruturados</strong> (EXIF, IPTC, XMP) com coordenadas, palavras-chave e categorias antes de publicar.</p>
+        <div class="meta-row"><span>⏱ 7 min</span><span>📅 junho 2026</span><span>🎯 Avançado</span></div>
+      </div>
+    </header>
+
+    <div class="container">
+      <div class="article-layout">
+        <div class="article-body">
+          <h2 id="o-que-sao-metadados">O que são metadados?</h2>
+          <p>Metadados são <strong>dados sobre dados</strong>. No contexto de uma imagem, são informações estruturadas (não visíveis na foto) que descrevem a imagem: quando foi tirada, com que câmara, onde, com que palavras-chave, etc. Existem 3 standards principais:</p>
+
+          <h3 id="exif">EXIF (Exchangeable Image File Format)</h3>
+          <p>O standard mais antigo (1995), criado por câmaras digitais. Inclui:</p>
+          <ul>
+            <li><strong>GPSLatitude / GPSLongitude</strong> — coordenadas geográficas em formato sexagesimal</li>
+            <li><strong>Artist / Copyright</strong> — autoria e direitos</li>
+            <li><strong>DateTime / DateTimeOriginal</strong> — quando a foto foi tirada</li>
+            <li><strong>Software</strong> — software usado para editar</li>
+            <li><strong>Make / Model</strong> — câmara</li>
+            <li><strong>XPRating / XPKeywords</strong> — rating (0-5) e palavras-chave (Windows-specific)</li>
+          </ul>
+
+          <h3 id="iptc">IPTC (International Press Telecommunications Council)</h3>
+          <p>Standard usado por fotojornalistas. Inclui:</p>
+          <ul>
+            <li><strong>Headline</strong> — título</li>
+            <li><strong>Caption / Description</strong> — descrição</li>
+            <li><strong>Keywords</strong> — palavras-chave (separadas por vírgula)</li>
+            <li><strong>Category</strong> — categoria</li>
+            <li><strong>City / State / Country</strong> — localização em texto</li>
+            <li><strong>By-line / By-line Title</strong> — autor e título</li>
+            <li><strong>Contact</strong> — info de contacto</li>
+            <li><strong>Date Created</strong> — data</li>
+          </ul>
+
+          <h3 id="xmp">XMP (Extensible Metadata Platform)</h3>
+          <p>Standard mais moderno (Adobe, 2001), baseado em XML/RDF. É o mais flexível e suporta qualquer namespace. Inclui os campos do EXIF e IPTC, mais:</p>
+          <ul>
+            <li><strong>dc:title, dc:creator, dc:subject</strong> (Dublin Core)</li>
+            <li><strong>photoshop:Credit, photoshop:Source</strong></li>
+            <li><strong>Iptc4xmpCore:CreatorContactInfo</strong></li>
+            <li><strong>xmpRights:Marked, xmpRights:UsageTerms</strong></li>
+          </ul>
+
+          <h2 id="porque-importa">Porque é que isto importa para Geo-SEO?</h2>
+          <p>O Google (e Bing) indexam os metadados das imagens. Quando uma foto tem:</p>
+          <ul>
+            <li><strong>GPS</strong> válido próximo da morada da empresa → sinal forte de localização</li>
+            <li><strong>Palavras-chave locais</strong> ("pastelaria Lisboa") no campo Keywords → relevância contextual</li>
+            <li><strong>Categoria</strong> corretamente preenchida → indexação temática</li>
+            <li><strong>Cidade/País</strong> consistentes com a ficha → NAP match</li>
+          </ul>
+          <p>...o Google Maps fica mais confiante de que a foto pertence àquela empresa, e mostra-a mais vezes no pacote local, no Google Imagens, e no Google Lens.</p>
+
+          <div class="callout callout-info">
+            <svg class="callout-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+            <p><strong>Dado real:</strong> um estudo da Moz (2023) mostrou que fotos com GPS + keywords aumentam em 38% a taxa de cliques em resultados de pesquisa local.</p>
+          </div>
+
+          <h2 id="como-o-conecta-rank-faz">Como o Conecta Rank faz isto?</h2>
+          <p>Na aba <strong>Geo-SEO</strong>, defines um template com:</p>
+          <ul>
+            <li>Nome comercial, morada, cidade, país</li>
+            <li>Palavras-chave (lista)</li>
+            <li>Categorias</li>
+            <li>Coordenadas (arrastando o pin no mini-mapa)</li>
+            <li>Rating (1-5 estrelas)</li>
+            <li>URL do Google Maps</li>
+          </ul>
+
+          <p>Depois, para cada foto carregada, o Conecta Rank:</p>
+          <ol>
+            <li>Calcula a altitude via <strong>Open-Meteo</strong> API</li>
+            <li>Converte latitude/longitude decimal → sexagesimal (graus, minutos, segundos)</li>
+            <li>Escreve <strong>3 camadas de metadados</strong> (EXIF + IPTC + XMP) no JPG</li>
+            <li>Faz download da imagem otimizada com o selo 🌐</li>
+          </ol>
+
+          <h2 id="porque-tripla-injecao">Porque é que escrevemos nos 3 standards?</h2>
+          <ul>
+            <li><strong>EXIF:</strong> lido pelo Google Maps, Google Earth, Windows Explorer, macOS Finder, Adobe Lightroom</li>
+            <li><strong>IPTC:</strong> lido por fotojornalistas, WordPress, e muitas CDNs</li>
+            <li><strong>XMP:</strong> lido por Adobe Bridge, Photoshop, e cresce em importância no ecossistema Google</li>
+          </ul>
+          <p>Ao escrever nos 3, maximizamos a compatibilidade com o maior número de ferramentas e plataformas.</p>
+
+          <h2 id="processo-em-lote">Processo em lote (PRO)</h2>
+          <p>No plano PRO, podes carregar <strong>N fotos</strong>, aplicar o mesmo template, e descarregar tudo num <strong>ZIP</strong>. Ideal para quem gere múltiplas filiais ou fotografa em eventos (ex: catering, hotelaria).</p>
+
+          <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+
+          <div class="faq-item">
+            <div class="faq-question">Posso editar metadados de uma foto já carregada no Google Maps?</div>
+            <div class="faq-answer"><p>Não diretamente na UI do Google. Tens de (1) descarregar a foto via Google My Business API ou pedir ao suporte do Google, (2) editar os metadados com uma ferramenta como o Conecta Rank, (3) voltar a carregar.</p></div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">Os metadados são preservados quando partilho a foto por WhatsApp ou email?</div>
+            <div class="faq-answer"><p><strong>WhatsApp:</strong> remove EXIF por defeito (configurável). <strong>Email:</strong> depende do cliente; Outlook preserva, Gmail remove. <strong>Google Photos:</strong> preserva EXIF mas remove IPTC/XMP.</p></div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">E a privacidade? Posso remover o GPS de uma foto antes de partilhar?</div>
+            <div class="faq-answer"><p>Sim. Quando publicas uma foto online (redes sociais, site), é boa prática remover o GPS para evitar revelar a tua morada. O Conecta Rank permite marcar o template como <code>"partilhável"</code> que escreve keywords e categoria, mas remove o GPS.</p></div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">Funciona com PNG ou só JPG?</div>
+            <div class="faq-answer"><p>Apenas JPG. PNG suporta metadados limitados (apenas XMP e alguns EXIF), e o Google Maps prefere JPG. A app converte automaticamente outros formatos para JPG.</p></div>
+          </div>
+
+          <div class="related">
+            <h3>Artigos relacionados</h3>
+            <div class="related-grid">
+              <a href="geo-seo-score.html" class="related-link">📊 Geo-SEO Score</a>
+              <a href="como-adicionar-localizacao.html" class="related-link">📍 Adicionar localização</a>
+              <a href="glossario.html" class="related-link">📖 Glossário</a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="toc">
+          <h4>Nesta página</h4>
+          <ul>
+            <li><a href="#o-que-sao-metadados">O que são metadados?</a></li>
+            <li><a href="#porque-importa">Porque importa</a></li>
+            <li><a href="#como-o-conecta-rank-faz">Como o Conecta Rank faz</a></li>
+            <li><a href="#processo-em-lote">Processo em lote</a></li>
+            <li><a href="#perguntas-frequentes">FAQ</a></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="help-footer">
+  <div class="container">
+    <div class="links"><a href="/">Voltar à App</a><a href="/help/">Centro de Ajuda</a><a href="/help/glossario.html">Glossário</a></div>
+    <div class="brand">Conecta Rank © 2026 · Lisboa, Portugal 🇵🇹</div>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

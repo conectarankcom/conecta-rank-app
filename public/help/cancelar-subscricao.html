@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Como cancelar ou mudar a tua subscrição — Centro de Ajuda · Conecta Rank</title>
+<meta name="description" content="Self-service via portal Stripe: cancela, faz downgrade para Starter, ou alterna entre mensal e anual." />
+<link rel="canonical" href="/help/cancelar-subscricao.html" />
+<meta property="og:title" content="Como cancelar ou mudar a tua subscrição" />
+<meta property="og:type" content="article" />
+<link rel="icon" type="image/png" href="/media__1780306494358.png" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="help-header">
+  <div class="container header-inner">
+    <a href="/help/" class="logo">
+      <div class="logo-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+      <span class="logo-text">Conecta<span>Rank</span></span>
+    </a>
+    <a href="/" class="btn-back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7M19 12H5"/></svg> Voltar à App</a>
+  </div>
+</header>
+
+<main>
+  <article>
+    <header class="article-header">
+      <div class="container-narrow">
+        <nav class="breadcrumb"><a href="/help/">Centro de Ajuda</a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg><span>Cancelar subscrição</span></nav>
+        <h1>Como cancelar ou mudar a tua subscrição</h1>
+        <p class="lede">Toda a gestão de faturação é self-service via o portal seguro da Stripe. Não precisas de enviar email nem de esperar — fazes tudo em 30 segundos.</p>
+        <div class="meta-row"><span>⏱ 3 min</span><span>📅 junho 2026</span><span>🎯 Iniciante</span></div>
+      </div>
+    </header>
+
+    <div class="container">
+      <div class="article-layout">
+        <div class="article-body">
+          <h2 id="como-aceder">Como aceder ao portal de faturação</h2>
+          <p>Há duas formas de abrir o portal Stripe:</p>
+
+          <h3 id="via-definicoes">Via Definições (recomendado)</h3>
+          <ol>
+            <li>Faz login no Conecta Rank.</li>
+            <li>Na barra lateral, clica em <strong>Definições</strong> (ícone de engrenagem).</li>
+            <li>Se já tens uma subscrição PRO, vais ver o card <strong>"Subscrição Stripe"</strong> com a data da próxima faturação e o teu Customer ID.</li>
+            <li>Clica no botão <strong>"Gerir Subscrição"</strong> (gradiente violeta).</li>
+            <li>És redirecionado para <code>billing.stripe.com</code>.</li>
+          </ol>
+
+          <h3 id="via-pricing-modal">Via Pricing Modal</h3>
+          <p>Se já és PRO e abres o modal de preços (por exemplo, ao clicar noutro link de upgrade), o card PRO mostra agora um botão <strong>"Plano Ativo: PRO"</strong> com um botão "Gerir Subscrição" secundário. Mesmo efeito.</p>
+
+          <h2 id="o-que-posso-fazer">O que posso fazer no portal?</h2>
+          <ul>
+            <li>📋 <strong>Ver histórico de pagamentos</strong> e descarregar faturas em PDF</li>
+            <li>💳 <strong>Atualizar método de pagamento</strong> (novo cartão)</li>
+            <li>🏠 <strong>Atualizar morada de faturação</strong> e NIF</li>
+            <li>🔄 <strong>Mudar de plano</strong> (mensal ↔ anual, ou downgrade para Starter)</li>
+            <li>⏸ <strong>Cancelar subscrição</strong> (com confirmação visual)</li>
+            <li>📧 <strong>Atualizar email de faturação</strong></li>
+          </ul>
+
+          <h2 id="cancelar">Como cancelar a subscrição</h2>
+          <ol>
+            <li>Abre o portal de faturação (via Definições ou PricingModal).</li>
+            <li>No portal Stripe, clica em <strong>"Cancelar plano"</strong> (canto inferior ou na secção do plano atual).</li>
+            <li>A Stripe pede-te para confirmar e mostra 2 opções:</li>
+          </ol>
+          <ul>
+            <li><strong>Cancelar no fim do ciclo</strong> (recomendado) — continuas PRO até à data que já pagaste; depois voltas a Starter.</li>
+            <li><strong>Cancelar imediatamente</strong> — perdes o PRO já. Os dados ficam intactos, mas as funcionalidades PRO ficam bloqueadas.</li>
+          </ul>
+          <ol start="4">
+            <li>Confirma. A Stripe mostra uma página de feedback (opcional). Não precisas de responder — podes sair.</li>
+            <li>Voltas ao Conecta Rank com o link <code>?portal=return</code>. A app sincroniza o estado da subscrição (pode levar até 30 segundos, dependendo do webhook).</li>
+          </ol>
+
+          <div class="callout callout-warn">
+            <svg class="callout-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/><path d="M12 9v4M12 17h.01"/></svg>
+            <p><strong>Reativação:</strong> se cancelares e quiseres voltar, basta abrir o PricingModal e escolher PRO Mensal/Anual. A tua conta fica em Starter, sem perder dados.</p>
+          </div>
+
+          <h2 id="mudar-plano">Mudar entre mensal e anual</h2>
+          <p>No portal Stripe, clica em <strong>"Mudar de plano"</strong> e escolhe o destino. A Stripe calcula o crédito proporcional:</p>
+          <ul>
+            <li><strong>Mensal → Anual:</strong> pagas a diferença entre o que já gastaste no mês atual e o custo anual proporcional. O ciclo reinicia.</li>
+            <li><strong>Anual → Mensal:</strong> continuas com o plano anual até ao fim do ciclo já pago. No fim, a renovação passa a ser mensal.</li>
+          </ul>
+
+          <h2 id="downgrade">Downgrade (PRO → Starter)</h2>
+          <p>Downgrade <strong>imediato</strong> via portal Stripe. A app deteta a mudança (evento <code>customer.subscription.deleted</code>) e desativa o PRO. Manténs:</p>
+          <ul>
+            <li>Todas as localizações (passas para 1, as outras ficam ocultas mas não apagadas — reativam se voltares a PRO)</li>
+            <li>Todos os templates de metadados</li>
+            <li>Todas as reviews geradas (passas para 5 créditos/mês)</li>
+            <li>Todos os posts (rascunhos + publicados)</li>
+          </ul>
+
+          <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+
+          <div class="faq-item">
+            <div class="faq-question">Vou perder os meus dados se cancelar?</div>
+            <div class="faq-answer"><p>Não. Todos os teus dados (localizações, posts, templates, reviews) ficam guardados. Ao voltares a PRO, recuperas tudo. Só perdes acesso imediato às funcionalidades PRO acima do limite Starter.</p></div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">Posso pedir reembolso total?</div>
+            <div class="faq-answer"><p>Sim, dentro de 7 dias após o pagamento (garantia incondicional). Contacta o suporte com o teu email de faturação. Após 7 dias, só cancelamento sem reembolso.</p></div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">Quanto tempo demora a propagar o cancelamento?</div>
+            <div class="faq-answer"><p>Imediato no portal Stripe, mas o Conecta Rank pode demorar até 30 segundos a sincronizar (via webhook). Se continuares a ver "Plano Ativo: PRO", faz logout e login de novo.</p></div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">O portal Stripe é seguro? Dou os meus dados bancários lá?</div>
+            <div class="faq-answer"><p>Sim, o portal é <code>billing.stripe.com</code> (Stripe). Os dados do cartão nunca passam pelo Conecta Rank. Stripe é PCI-DSS Service Provider Level 1.</p></div>
+          </div>
+
+          <div class="related">
+            <h3>Artigos relacionados</h3>
+            <div class="related-grid">
+              <a href="pagamentos-stripe.html" class="related-link">💳 Pagamentos Stripe</a>
+              <a href="pricing.html" class="related-link">💎 Planos e preços</a>
+              <a href="conta-lgpd.html" class="related-link">🛡️ Eliminar conta</a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="toc">
+          <h4>Nesta página</h4>
+          <ul>
+            <li><a href="#como-aceder">Como aceder ao portal</a></li>
+            <li><a href="#o-que-posso-fazer">O que posso fazer</a></li>
+            <li><a href="#cancelar">Como cancelar</a></li>
+            <li><a href="#mudar-plano">Mudar plano</a></li>
+            <li><a href="#perguntas-frequentes">FAQ</a></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="help-footer">
+  <div class="container">
+    <div class="links"><a href="/">Voltar à App</a><a href="/help/">Centro de Ajuda</a><a href="/help/glossario.html">Glossário</a></div>
+    <div class="brand">Conecta Rank © 2026 · Lisboa, Portugal 🇵🇹</div>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

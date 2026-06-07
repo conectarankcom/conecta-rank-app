@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Allow: /help/
+Disallow: /api/
+
+Sitemap: https://conectarank.pt/sitemap.xml

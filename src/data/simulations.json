@@ -1,0 +1,48 @@
+{
+  "posts": {
+    "barbearia": {
+      "keywords": ["barbearia", "barbeiro", "cabelo", "corte", "barba"],
+      "paragraphs": [
+        "Encontrar um espaço que compreenda a importância do estilo e da imagem pessoal nos dias de hoje não é uma tarefa fácil. Na nossa rotina acelerada, o momento do autocuidado masculino tornou-se essencial, exigindo um ambiente acolhedor e profissionais que dominem técnicas avançadas. É exatamente aqui que o {{locationName}} se destaca na nossa comunidade local, oferecendo uma experiência premium que vai muito além de um simples serviço comercial rápido.",
+        "Acreditamos que cada detalhe faz a diferença, desde a escolha de produtos de alta gama até à precisão de cada corte. Se procura por um {{kw1}} de confiança na região, o nosso espaço foi desenhado para ser o seu refúgio de estilo. A nossa equipa de especialistas é altamente treinada para criar um {{kw2}} moderno e adequado à sua fisionomia, garantindo que saia com a sua autoestima no topo. Além disso, dedicamos um cuidado especial ao {{kw3}}, aplicando toalhas quentes e óleos hidratantes para o máximo conforto da sua pele.",
+        "Mais do que apenas tesouras e navalhas, entregamos uma verdadeira consultoria de visagismo focada no seu bem-estar diário. Convidamos todos os homens que valorizam a sua aparência a vivenciarem esta experiência única no {{locationName}}. Venha relaxar, tomar uma bebida premium connosco e renovar a sua melhor versão. Faça hoje mesmo o seu agendamento através do nosso site oficial ou entre em contacto direto. Estamos de portas abertas para lhe proporcionar o atendimento de excelência que merece na nossa cidade."
+      ],
+      "paddingTemplate": " O nosso compromisso é garantir que cada interação com o nosso negócio traga valor real e duradouro. Venha descobrir os nossos serviços personalizados de {{paddingKw}} na nossa freguesia."
+    },
+    "restaurante": {
+      "keywords": ["restaurante", "comer", "comida", "bacalhau", "culinaria", "grelhado", "gastronomia"],
+      "paragraphs": [
+        "Quantas vezes se sentou à mesa e sentiu que estava apenas a fazer mais uma refeição, em vez de vivenciar uma verdadeira celebração de sabores? A pressa do quotidiano muitas vezes afasta-nos da essência da boa mesa, onde o aroma dos temperos e a frescura dos ingredientes contam uma história de paixão. No {{locationName}}, contrariamos essa tendência ao resgatar o prazer da partilha e da autêntica cozinha artesanal de proximidade.",
+        "A nossa cozinha é focada em honrar a rica {{kw1}}, transformando receitas de gerações em pratos repletos de alma e sabor contemporâneo. Trabalhamos exclusivamente em parceria com produtores regionais para garantir que apenas {{kw2}} cheguem ao seu prato, respeitando o ciclo natural das estações. Cada prato é preparado na hora pela nossa dedicada equipa, proporcionando-lhe uma {{kw3}} que desperta memórias afetivas e preenche o paladar com pura autenticidade.",
+        "Seja para um almoço de negócios descontraído, um jantar romântico ou uma celebração de família, encontrará no {{locationName}} o cenário ideal e um acolhimento caloroso inesquecível. Convidamos todos os apaixonados por boa comida a fazerem a sua reserva de mesa connosco. Descubra os nossos vinhos selecionados e surpreenda-se com as nossas sobremesas autorais feitas na casa. Visite o nosso site para consultar a ementa atualizada e garantir a sua mesa esta semana."
+      ],
+      "paddingTemplate": " O nosso compromisso é garantir que cada interação com o nosso negócio traga valor real e duradouro. Venha descobrir os nossos serviços personalizados de {{paddingKw}} na nossa freguesia."
+    },
+    "generic": {
+      "keywords": [],
+      "paragraphs": [
+        "No mercado dinâmico de hoje, encontrar uma parceria comercial que realmente compreenda as dores do seu negócio e entregue resultados práticos é um grande desafio. A maioria das soluções disponíveis peca pela falta de personalização, oferecendo metodologias genéricas que não geram impacto real no seu dia a dia. É para romper com essa abordagem superficial que o {{locationName}} atua diretamente na nossa região, prestando um suporte de proximidade e alto valor.",
+        "Focamo-nos em desenvolver {{kw1}} de altíssima eficácia, perfeitamente alinhadas com os objetivos específicos e as reais necessidades de cada cliente. A nossa {{kw2}} é composta por profissionais altamente qualificados e em constante formação, prontos para diagnosticar falhas e implementar melhorias com máxima precisão técnica. Acreditamos que um {{kw3}} sustentável se constrói com rigor, transparência e um acompanhamento próximo ao longo de todo o percurso.",
+        "Não se contente com serviços básicos padronizados que não geram valor de longo prazo para a sua marca. Convidamos a sua empresa a dar o próximo passo rumo ao sucesso em conjunto com o {{locationName}}. Fale connosco hoje mesmo para obter uma auditoria inicial gratuita e descobrir como podemos ajudar a otimizar a sua rotina com total segurança. Aceda ao nosso site ou faça uma chamada direta para fazer a sua marca decolar na nossa cidade."
+      ],
+      "paddingTemplate": " O nosso compromisso é garantir que cada interação com o nosso negócio traga valor real e duradouro. Venha descobrir os nossos serviços personalizados de {{paddingKw}} na nossa freguesia."
+    }
+  },
+  "reviews": {
+    "highRating": [
+      "Ficamos muito felizes em receber a sua avaliação positiva! Nosso principal objetivo é proporcionar uma experiência incrível aos nossos clientes. É maravilhoso saber que nosso compromisso e dedicação foram percebidos por você. Agradecemos muito o carinho e esperamos ter a oportunidade de recebê-lo novamente em breve.",
+      "Muito obrigado pelo feedback tão positivo! Toda a nossa equipe se dedica diariamente para oferecer o melhor atendimento e qualidade. Comentários como o seu enchem o nosso time de orgulho e motivação. Estaremos sempre de braços abertos para atendê-lo!",
+      "Agradecemos de coração a sua avaliação de 5 estrelas! Saber que você teve uma experiência satisfatória é a nossa maior recompensa. Continuaremos trabalhando firme para manter esse padrão elevado. Até a sua próxima visita!"
+    ],
+    "lowRating": [
+      "Olá, agradecemos por compartilhar seu feedback conosco. Lamentamos profundamente que sua experiência não tenha correspondido às suas expectativas. Levamos críticas como a sua muito a sério para melhorar continuamente nossos serviços. Por favor, entre em contato direto conosco pelo nosso e-mail ou telefone para podermos entender melhor o ocorrido e resolver isso da melhor forma.",
+      "Pedimos sinceras desculpas pelo transtorno e pela falha na organização do nosso atendimento. Esse comportamento não reflete o padrão de qualidade que prezamos em nosso estabelecimento. Já repassamos seu comentário para os gerentes responsáveis. Gostaríamos muito de conversar com você diretamente para compensar essa falha. Por favor, entre em contato conosco.",
+      "Lamentamos muito saber que a sua visita não foi satisfatória. Agradecemos por apontar esse ponto crítico sobre o tempo de espera, pois nos ajuda a identificar gargalos em nosso serviço. Estamos trabalhando em melhorias imediatas em nossa operação para garantir que isso não se repita. Esperamos ter a chance de recuperar a sua confiança em uma futura oportunidade."
+    ]
+  },
+  "formats": {
+    "targetMin": 1350,
+    "targetMax": 1480,
+    "truncationSuffix": " Contacte-nos!"
+  }
+}

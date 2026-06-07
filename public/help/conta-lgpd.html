@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Os teus direitos RGPD / LGPD — Centro de Ajuda · Conecta Rank</title>
+<meta name="description" content="Como exportar todos os teus dados em JSON, ou eliminar a conta definitivamente, em conformidade com a lei." />
+<link rel="canonical" href="/help/conta-lgpd.html" />
+<meta property="og:title" content="Os teus direitos RGPD / LGPD" />
+<meta property="og:type" content="article" />
+<link rel="icon" type="image/png" href="/media__1780306494358.png" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="help-header">
+  <div class="container header-inner">
+    <a href="/help/" class="logo">
+      <div class="logo-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+      <span class="logo-text">Conecta<span>Rank</span></span>
+    </a>
+    <a href="/" class="btn-back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7M19 12H5"/></svg> Voltar à App</a>
+  </div>
+</header>
+
+<main>
+  <article>
+    <header class="article-header">
+      <div class="container-narrow">
+        <nav class="breadcrumb"><a href="/help/">Centro de Ajuda</a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg><span>Conta e privacidade</span></nav>
+        <h1>Os teus direitos RGPD / LGPD</h1>
+        <p class="lede">O Conecta Rank está em conformidade com o <strong>Regulamento Geral sobre a Proteção de Dados</strong> (RGPD, UE 2016/679) e a <strong>Lei Geral de Proteção de Dados</strong> brasileira (LGPD, Lei 13.709/2018). Tens direito a saber, portar e apagar os teus dados.</p>
+        <div class="meta-row"><span>⏱ 3 min</span><span>📅 junho 2026</span><span>🎯 Iniciante</span></div>
+      </div>
+    </header>
+
+    <div class="container">
+      <div class="article-layout">
+        <div class="article-body">
+          <h2 id="onde-estao-os-meus-dados">Onde estão os meus dados?</h2>
+          <p>Os teus dados são armazenados em <strong>supabase.com</strong>, na região <strong>eu-central-1</strong> (Frankfurt, Alemanha). Servidores operados pela Supabase Inc. sob contratos com cláusulas-modelo da UE. Toda a comunicação é encriptada em trânsito (TLS 1.2+) e em repouso (AES-256).</p>
+
+          <h2 id="art-15-aceder">Art. 15.º RGPD — Direito de acesso</h2>
+          <p>A qualquer momento, podes ver todos os dados que temos sobre ti exportando um ficheiro JSON (ver instruções abaixo). A exportação inclui:</p>
+          <ul>
+            <li>O teu perfil (id, email, nome, créditos, estado PRO)</li>
+            <li>Todas as localizações/empresas que cadastraste</li>
+            <li>Todos os posts (rascunhos, agendados, publicados)</li>
+            <li>Todas as reviews (geradas e respondidas)</li>
+            <li>Todos os templates de metadados Geo-SEO</li>
+          </ul>
+
+          <h2 id="art-20-portabilidade">Art. 20.º RGPD — Direito à portabilidade</h2>
+          <p>O ficheiro JSON gerado pela exportação está num formato aberto e legível por máquinas. Podes importá-lo noutra ferramenta, guardá-lo como arquivo pessoal, ou partilhá-lo com o teu contabilista (ex: para auditoria).</p>
+
+          <h3 id="como-exportar">Como exportar os teus dados</h3>
+          <ol>
+            <li>Faz login no Conecta Rank.</li>
+            <li>Na barra lateral, clica em <strong>Definições</strong>.</li>
+            <li>Desce até à secção <strong>"Conta e Privacidade"</strong> (marcada com badge LGPD/RGPD).</li>
+            <li>No card <strong>"Exportar os meus dados"</strong> (ícone de documento cyan), clica em <strong>"Descarregar JSON"</strong>.</li>
+            <li>É gerado um ficheiro <code>conectarank-export-2026-06-05.json</code> na tua pasta de downloads.</li>
+          </ol>
+
+          <h2 id="art-17-apagar">Art. 17.º RGPD — Direito ao apagamento</h2>
+          <p>Se quiseres encerrar a tua conta e apagar todos os dados, o processo é irreversível mas simples. A eliminação é feita em duas fases para evitar eliminações acidentais:</p>
+
+          <h3 id="como-eliminar">Como eliminar a conta</h3>
+          <ol>
+            <li>Faz login.</li>
+            <li>Definições → <strong>"Conta e Privacidade"</strong>.</li>
+            <li>No card <strong>"Eliminar a minha conta"</strong> (ícone de aviso rose), clica em <strong>"Eliminar conta permanentemente"</strong>.</li>
+            <li>Abre-se um modal de confirmação. Para evitar cliques acidentais, tens de escrever literalmente <code>ELIMINAR</code> (em maiúsculas) numa caixa de texto.</li>
+            <li>Clica em <strong>"Eliminar definitivamente"</strong>.</li>
+            <li>A Edge Function <code>delete-user-account</code> corre no Supabase e elimina:</li>
+          </ol>
+          <ul>
+            <li>O teu perfil (tabela <code>profiles</code>)</li>
+            <li>Todas as localizações (cascade)</li>
+            <li>Todos os posts, reviews e templates (cascade)</li>
+            <li>A tua conta de autenticação (<code>auth.users</code>)</li>
+          </ul>
+          <ol start="7">
+            <li>És redirecionado para a landing page. A sessão é terminada.</li>
+          </ol>
+
+          <div class="callout callout-warn">
+            <svg class="callout-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/><path d="M12 9v4M12 17h.01"/></svg>
+            <p><strong>Atenção:</strong> a eliminação é <strong>permanente e irreversível</strong>. Se quiseres voltar, terás de criar uma nova conta do zero (email diferente, dados perdidos).</p>
+          </div>
+
+          <h2 id="e-a-subscricao-stripe">E a minha subscrição Stripe?</h2>
+          <p>Quando eliminas a conta, a <strong>subscrição PRO não é cancelada automaticamente</strong> (não queremos cancelar involuntariamente a subscrição de alguém). Deves cancelar a subscrição primeiro via o <a href="cancelar-subscricao.html">portal de faturação</a> e só depois eliminar a conta.</p>
+          <p>Se eliminares a conta sem cancelar, a Stripe continua a cobrar até cancelares manualmente. Para evitar isto, contacta o suporte (que pode cancelar a subscrição por ti via API).</p>
+
+          <h2 id="subcontratantes">Subcontratantes (sub-processadores)</h2>
+          <p>Os teus dados são processados pelos seguintes subcontratantes, todos com contratos de tratamento de dados conformes com o RGPD:</p>
+          <ul>
+            <li><strong>Supabase Inc.</strong> — base de dados e autenticação (Frankfurt, EU)</li>
+            <li><strong>Cloudflare Inc.</strong> — CDN e DDoS protection (rede global)</li>
+            <li><strong>Stripe Payments Europe Ltd.</strong> — processamento de pagamentos (Dublin, EU)</li>
+            <li><strong>OpenAI L.L.C.</strong> — geração de texto IA (pode processar prompts em servidores nos EUA)</li>
+            <li><strong>Sentry GmbH</strong> — monitorização de erros (Frankfurt, EU)</li>
+            <li><strong>PostHog EU Ltd.</strong> — analytics (apenas se consentires; servidores EU)</li>
+          </ul>
+
+          <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+
+          <div class="faq-item">
+            <div class="faq-question">Posso exportar dados de outro utilizador?</div>
+            <div class="faq-answer"><p>Não. Por design, só podes exportar os <strong>teus próprios dados</strong> (autenticado com o teu JWT). Não há backdoor de admin para a API pública.</p></div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">Em quanto tempo a eliminação é processada?</div>
+            <div class="faq-answer"><p>Imediatamente após a confirmação. A Edge Function executa um <code>DELETE</code> síncrono e devolve 200 OK. A app redireciona-te após ~1.5s.</p></div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">Posso recuperar dados depois de eliminar?</div>
+            <div class="faq-answer"><p>Não. Uma vez eliminada a conta, os dados são apagados fisicamente. Por isso, exporta sempre um JSON antes de eliminar.</p></div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">Quem é o Encarregado de Proteção de Dados (DPO)?</div>
+            <div class="faq-answer"><p>Para questões formais de RGPD, contacta <code>dpo@conectarank.pt</code>. Resposta em até 30 dias conforme Art. 12.º n.º 3 do RGPD.</p></div>
+          </div>
+
+          <div class="related">
+            <h3>Artigos relacionados</h3>
+            <div class="related-grid">
+              <a href="cancelar-subscricao.html" class="related-link">🔄 Cancelar subscrição</a>
+              <a href="pricing.html" class="related-link">💎 Planos e preços</a>
+              <a href="glossario.html" class="related-link">📖 Glossário Geo-SEO</a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="toc">
+          <h4>Nesta página</h4>
+          <ul>
+            <li><a href="#onde-estao-os-meus-dados">Onde estão os dados?</a></li>
+            <li><a href="#art-15-aceder">Art. 15.º — Acesso</a></li>
+            <li><a href="#art-20-portabilidade">Art. 20.º — Portabilidade</a></li>
+            <li><a href="#art-17-apagar">Art. 17.º — Apagamento</a></li>
+            <li><a href="#subcontratantes">Subcontratantes</a></li>
+            <li><a href="#perguntas-frequentes">FAQ</a></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="help-footer">
+  <div class="container">
+    <div class="links"><a href="/">Voltar à App</a><a href="/help/">Centro de Ajuda</a><a href="/help/glossario.html">Glossário</a></div>
+    <div class="brand">Conecta Rank © 2026 · Lisboa, Portugal 🇵🇹</div>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

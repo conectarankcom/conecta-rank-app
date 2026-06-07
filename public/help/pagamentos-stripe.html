@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Como funcionam os pagamentos Stripe — Centro de Ajuda · Conecta Rank</title>
+<meta name="description" content="Cartões aceites, segurança PCI-DSS, onde encontrar faturas, e o que fazer se o pagamento falhar." />
+<link rel="canonical" href="/help/pagamentos-stripe.html" />
+<meta property="og:title" content="Como funcionam os pagamentos Stripe" />
+<meta property="og:type" content="article" />
+<link rel="icon" type="image/png" href="/media__1780306494358.png" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="help-header">
+  <div class="container header-inner">
+    <a href="/help/" class="logo">
+      <div class="logo-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+      <span class="logo-text">Conecta<span>Rank</span></span>
+    </a>
+    <a href="/" class="btn-back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7M19 12H5"/></svg> Voltar à App</a>
+  </div>
+</header>
+
+<main>
+  <article>
+    <header class="article-header">
+      <div class="container-narrow">
+        <nav class="breadcrumb"><a href="/help/">Centro de Ajuda</a><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg><span>Pagamentos Stripe</span></nav>
+        <h1>Como funcionam os pagamentos Stripe</h1>
+        <p class="lede">Os pagamentos do Conecta Rank são processados pela Stripe, líder mundial em processamento de pagamentos online. Aqui explico tudo o que precisas de saber.</p>
+        <div class="meta-row"><span>⏱ 4 min</span><span>📅 junho 2026</span><span>🎯 Iniciante</span></div>
+      </div>
+    </header>
+
+    <div class="container">
+      <div class="article-layout">
+        <div class="article-body">
+          <h2 id="o-que-e-a-stripe">O que é a Stripe?</h2>
+          <p>A <strong>Stripe</strong> é uma empresa americana fundada em 2010, usada por milhões de empresas em todo o mundo (incluindo Amazon, Google, Shopify, Lyft) para processar pagamentos online. Opera sob licenças bancárias europeias (EBA — European Banking Authority) e está em conformidade com o regime PSD2 da União Europeia.</p>
+
+          <h2 id="seguranca">Segurança</h2>
+          <div class="callout callout-success">
+            <svg class="callout-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>
+            <p><strong>O Conecta Rank nunca vê, armazena ou transmite o número do teu cartão.</strong> Quando clicas em "Assinar", és redirecionado para a página segura do Stripe (stripe.com), onde inseres os dados do cartão diretamente. Voltas à nossa app só com a confirmação de pagamento.</p>
+          </div>
+
+          <p>A Stripe é certificada <strong>PCI-DSS Service Provider Level 1</strong> — o mais alto nível de segurança para processamento de cartões. Os dados são encriptados em trânsito (TLS 1.2+) e em repouso (AES-256).</p>
+
+          <h2 id="metodos-aceites">Métodos de pagamento aceites</h2>
+          <ul>
+            <li>💳 <strong>Visa</strong></li>
+            <li>💳 <strong>Mastercard</strong></li>
+            <li>💳 <strong>American Express</strong></li>
+            <li>📱 <strong>Apple Pay</strong> (Safari, iOS)</li>
+            <li>📱 <strong>Google Pay</strong> (Chrome, Android)</li>
+            <li>🔗 <strong>SEPA Direct Debit</strong> (disponível brevemente)</li>
+          </ul>
+          <p>Para pagamento anual por transferência bancária, contacta o suporte.</p>
+
+          <h2 id="faturas">Faturas e recibos</h2>
+          <p>A Stripe gera automaticamente uma fatura para cada pagamento. Podes aceder a todas as tuas faturas no portal de faturação (clica em "Gerir Subscrição" em <strong>Definições → Subscrição Stripe</strong>):</p>
+          <ul>
+            <li>Descarregar PDF da fatura</li>
+            <li>Adicionar/atualizar NIF (para fatura com número fiscal válido)</li>
+            <li>Atualizar morada de faturação</li>
+            <li>Ver histórico completo de pagamentos</li>
+          </ul>
+
+          <h2 id="renovacao">Renovação automática</h2>
+          <p>As subscrições PRO (mensal e anual) <strong>renovam-se automaticamente</strong> no fim do ciclo. Pagas o mesmo valor, pela mesma forma de pagamento, sem interrupção de serviço.</p>
+
+          <div class="callout callout-info">
+            <svg class="callout-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+            <p>Podes <strong>cancelar a qualquer momento</strong> e continuar a usar o PRO até ao fim do ciclo já pago. Sem perguntas, sem multas. Vê <a href="cancelar-subscricao.html">como cancelar</a>.</p>
+          </div>
+
+          <h2 id="pagamento-falhou">O pagamento falhou — o que fazer?</h2>
+          <p>Se o cartão foi recusado (fundos insuficientes, expirado, bloqueado pelo banco, etc.), a Stripe tenta 3 vezes em 7 dias antes de cancelar a subscrição. O Conecta Rank deteta a falha e:</p>
+          <ol>
+            <li>Mostra um toast amarelo no login: <em>"Atualiza o teu método de pagamento"</em></li>
+            <li>Envia um email automático com link direto para o portal Stripe</li>
+            <li>Desativa o PRO (mas mantém a tua conta e dados intactos)</li>
+          </ol>
+
+          <p>Para resolver, basta atualizar o cartão no portal de faturação. A subscrição é reativada em segundos.</p>
+
+          <h2 id="fraude">E se houver fraude?</h2>
+          <p>A Stripe usa machine learning para detetar transações fraudulentas. Se o teu cartão for usado sem autorização, contacta imediatamente o teu banco e a Stripe (<a href="https://support.stripe.com" target="_blank" rel="noopener">support.stripe.com</a>). A Stripe reembolsa transações fraudulentas e investiga. O Conecta Rank também é notificado e bloqueia a conta afetada como precaução.</p>
+
+          <h2 id="reembolsos">Política de reembolso</h2>
+          <p>Oferecemos <strong>garantia incondicional de 7 dias</strong>. Se não ficares satisfeito com o PRO nos primeiros 7 dias, contacta o suporte e reembolsamos 100% do valor pago, sem perguntas.</p>
+          <p>Após os 7 dias, não há reembolso proporcional — mas podes cancelar a qualquer momento e continuar a usar o serviço até ao fim do ciclo pago.</p>
+
+          <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+
+          <div class="faq-item">
+            <div class="faq-question">Posso usar um cartão empresarial?</div>
+            <div class="faq-answer"><p>Sim. Cartões business (Visa Business, Mastercard Business) são aceites normalmente. A fatura sai com o nome da empresa se a morada de faturação estiver em nome dela.</p></div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">Posso pagar em EUR ou só em USD?</div>
+            <div class="faq-answer"><p>Pagas em <strong>EUR</strong>. A Stripe trata da conversão se o teu cartão estiver noutra moeda (o teu banco pode cobrar uma taxa de conversão).</p></div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">Como altero o cartão de pagamento?</div>
+            <div class="faq-answer"><p>Portal de faturação Stripe → <strong>"Métodos de pagamento"</strong> → adicionar novo cartão → definir como predefinido. Próxima cobrança usa o novo cartão.</p></div>
+          </div>
+
+          <div class="related">
+            <h3>Artigos relacionados</h3>
+            <div class="related-grid">
+              <a href="cancelar-subscricao.html" class="related-link">🔄 Cancelar subscrição</a>
+              <a href="pricing.html" class="related-link">💎 Planos e preços</a>
+              <a href="conta-lgpd.html" class="related-link">🛡️ Conta e privacidade</a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="toc">
+          <h4>Nesta página</h4>
+          <ul>
+            <li><a href="#o-que-e-a-stripe">O que é a Stripe?</a></li>
+            <li><a href="#seguranca">Segurança</a></li>
+            <li><a href="#metodos-aceites">Métodos aceites</a></li>
+            <li><a href="#faturas">Faturas e recibos</a></li>
+            <li><a href="#pagamento-falhou">Pagamento falhou</a></li>
+            <li><a href="#reembolsos">Reembolsos</a></li>
+            <li><a href="#perguntas-frequentes">FAQ</a></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="help-footer">
+  <div class="container">
+    <div class="links"><a href="/">Voltar à App</a><a href="/help/">Centro de Ajuda</a><a href="/help/glossario.html">Glossário</a></div>
+    <div class="brand">Conecta Rank © 2026 · Lisboa, Portugal 🇵🇹</div>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
